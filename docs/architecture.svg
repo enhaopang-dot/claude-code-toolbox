@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <rect width="1200" height="420" fill="#ffffff"/>
+  <text x="40" y="52" font-size="22" font-weight="600" fill="#0f172a">Three checks before Claude Code ships anything</text>
+  <text x="40" y="82" font-size="14" fill="#64748b">Small read-only scripts for cost, leaks and tone.</text>
+  <rect x="40" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="60" y="158" font-size="17" font-weight="600" fill="#0f172a">1  Budget</text>
+  <text x="60" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">context_budget_check.py</text>
+  <text x="60" y="216" font-size="13" fill="#475569">fixed injection cost</text>
+  <text x="60" y="238" font-size="13" fill="#475569">know what every session pays</text>
+  <rect x="330" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="350" y="158" font-size="17" font-weight="600" fill="#0f172a">2  Outbound</text>
+  <text x="350" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">outbound_scan.py</text>
+  <text x="350" y="216" font-size="13" fill="#475569">keys / intranet IPs / local paths</text>
+  <text x="350" y="238" font-size="13" fill="#475569">last gate before publish</text>
+  <rect x="620" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="640" y="158" font-size="17" font-weight="600" fill="#0f172a">3  Tone</text>
+  <text x="640" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">ai_tone_scan.py</text>
+  <text x="640" y="216" font-size="13" fill="#475569">obvious AI-writing tells</text>
+  <text x="640" y="238" font-size="13" fill="#475569">catch them before readers do</text>
+  <rect x="910" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="930" y="158" font-size="17" font-weight="600" fill="#0f172a">4  Wire it</text>
+  <text x="930" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">checklist / CI</text>
+  <text x="930" y="216" font-size="13" fill="#475569">run before every outbound step</text>
+  <text x="930" y="238" font-size="13" fill="#475569">same command, every time</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M0,1 L8,5 L0,9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <line x1="282" y1="195" x2="324" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="572" y1="195" x2="614" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="862" y1="195" x2="904" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="310" width="1110" height="70" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="64" y="342" font-size="14" font-weight="600" fill="#0369a1">Read-only by design</text>
+  <text x="64" y="366" font-size="13" fill="#0c4a6e">All three scripts only report; hits need a human call: false positive or real leak.</text>
+</svg>

@@ -4,6 +4,13 @@ Three small scripts that check what your Claude Code setup silently costs you 鈥
 
 **Keywords**: claude-code 路 context-budget 路 token-estimation 路 secret-scanning 路 pre-commit 路 ai-writing-detection 路 skills
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![Workflow diagram](docs/architecture.svg)
+
+> Three read-only checks wired into a publish checklist.
+
 ---
 
 ## 馃 For AI agents: if you get stuck, hand it back to the human
